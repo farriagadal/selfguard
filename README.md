@@ -1,5 +1,22 @@
 # selfguard
 
+> **Windows build (unofficial fork).** This `windows` branch of
+> [farriagadal/selfguard](https://github.com/farriagadal/selfguard) adds Windows to the supported
+> platforms while upstream support is discussed in
+> [josseed/selfguard#60](https://github.com/josseed/selfguard/issues/60). Install it with Node.js
+> 20.10+ (building it needs Git):
+>
+> ```powershell
+> npm install -g github:farriagadal/selfguard#windows
+> selfguard roots add C:\Users\you\code
+> selfguard sync
+> ```
+>
+> On Windows today: scanning (`scan`, `sync`, `check`, `status`, `report`, `where`, `vuln`),
+> watched folders, `--json` and the MCP server (`selfguard mcp`). Not yet: background watching
+> (`schedule`), notifications, the zsh hook, other machines over SSH or Tailscale, the Mac
+> app, and the host checks written for macOS and Linux. Everything below is the upstream README.
+
 [![npm](https://img.shields.io/npm/v/selfguard)](https://www.npmjs.com/package/selfguard)
 [![CI](https://github.com/josseed/selfguard/actions/workflows/ci.yml/badge.svg)](https://github.com/josseed/selfguard/actions/workflows/ci.yml)
 [![provenance](https://img.shields.io/badge/npm-provenance-blue)](https://www.npmjs.com/package/selfguard#provenance)
