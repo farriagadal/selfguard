@@ -3,11 +3,12 @@
 > **Windows build (unofficial fork).** This `windows` branch of
 > [farriagadal/selfguard](https://github.com/farriagadal/selfguard) adds Windows to the supported
 > platforms while upstream support is discussed in
-> [josseed/selfguard#60](https://github.com/josseed/selfguard/issues/60). Install it with Node.js
-> 20.10+ (building it needs Git):
+> [josseed/selfguard#60](https://github.com/josseed/selfguard/issues/60) and
+> [#61](https://github.com/josseed/selfguard/pull/61). Install it with Node.js
+> 20.10+:
 >
 > ```powershell
-> npm install -g github:farriagadal/selfguard#windows
+> npm install -g https://github.com/farriagadal/selfguard/releases/download/v0.22.0-windows.1/selfguard-0.22.0.tgz
 > selfguard roots add C:\Users\you\code
 > selfguard sync
 > ```
